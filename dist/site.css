@@ -13,3 +13,6 @@
 .source-field{position:absolute;z-index:101;resize:none;background:transparent;color:#a1a1aa;border:0;padding:0;line-height:20px;font-family:Inter;outline:none}.source-field:focus{box-shadow:0 1px #ffbb00}.hotspot:hover{background:transparent}#step-description{min-height:120px;padding:16px 0;border-top:1px solid #ffffff18;border-bottom:1px solid #ffffff18;color:#dadce2}#step-description:before{content:"КУДА НАЖАТЬ";display:block;font-size:10px;letter-spacing:1.6px;color:#ffdd2d;margin-bottom:10px}@media(max-width:850px){aside #step-description{display:block;min-height:0;font-size:13px;margin:12px 0;padding:12px 0}}
 
 .text{-webkit-font-smoothing:antialiased;font-optical-sizing:none}
+
+/* Only the two editorial story frames use natural text flow. */
+.story-layout{position:absolute;left:28px;top:335px;width:346px;display:flex;flex-direction:column;gap:12px}.story-layout .story-accent{flex:none}.story-underline{position:relative;height:24px;margin-top:-8px;pointer-events:none}
